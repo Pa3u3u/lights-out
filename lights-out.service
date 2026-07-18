@@ -1,0 +1,11 @@
+[Unit]
+Description=Turn off RGB lights when mpv is fullscreen
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+ExecStart=%h/.local/bin/lights-out
+Restart=on-failure
+
+[Install]
+WantedBy=graphical-session.target
