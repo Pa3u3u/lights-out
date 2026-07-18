@@ -1,0 +1,13 @@
+[package]
+name = "lights-out"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+futures = "0.3.31"
+futures-util = "0.3.31"
+openrgb = "0.1.2"
+serde = { version = "1", features = ["derive"] }
+tokio = { version = "1.44.0", features = ["macros", "rt", "time"] }
+yaml_serde = "0.10"
+zbus = "5.5.0"
